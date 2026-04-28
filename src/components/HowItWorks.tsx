@@ -11,9 +11,9 @@ export default function HowItWorks() {
     <section className="py-24 px-8 bg-[#0a0a0a]">
       <div className="max-w-7xl mx-auto">
         <span className="text-brand-gold text-sm font-medium tracking-widest uppercase mb-4 block">Fluxo de Experiência</span>
-        <h2 className="text-5xl font-bold mb-16">O PRODUTO <br/>LINK HIGIENIZADOR</h2>
-        <div className="grid md:grid-cols-2 gap-12">
-          <img src="https://res.cloudinary.com/dqukldtq1/image/upload/v1777251456/WhatsApp_Image_2026-04-26_at_9.50.03_PM_jwsofj.jpg" alt="Estação Link" className="bg-gray-800 rounded-3xl h-[500px] w-full object-cover shine-effect" />
+        <h2 className="text-3xl md:text-5xl font-bold mb-16">O PRODUTO <br/>LINK HIGIENIZADOR</h2>
+        <div className="grid lg:grid-cols-2 gap-12">
+          <img src="https://res.cloudinary.com/dqukldtq1/image/upload/v1777251456/WhatsApp_Image_2026-04-26_at_9.50.03_PM_jwsofj.jpg" alt="Estação Link" className="bg-gray-800 rounded-3xl h-[300px] md:h-[500px] w-full object-cover shine-effect" />
           <div className="space-y-6">
             {steps.map((step, index) => (
               <motion.div key={index} initial={{ opacity: 0, x: 50 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }} className="p-6 border border-gray-800 rounded-2xl hover:border-brand-gold/30 transition-all cursor-pointer group">
